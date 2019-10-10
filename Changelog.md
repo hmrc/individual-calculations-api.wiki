@@ -1,3 +1,14 @@
+## 10th October 2019
+🎉**Endpoints released for testing** `v1.0` `Testable in Sandbox`
+* Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs
+* Retrieve Self Assessment Tax Calculation End Of Year Estimate
+
+:wrench: Updates to: `v1.0` `Testable in Sandbox`
+* Retrieve Self Assessment Tax Calculation Metadata - new field added
+* Retrieve Self Assessment Tax Calculation Income Tax and NICs Calculated - restructured some fields
+* Retrieve Self Assessment Tax Calculation Messages - documentation update
+
+
 ## 30th September 2019
 
 🎉**Endpoints released for testing** `v1.0` `Documentation + Testable in Sandbox`
