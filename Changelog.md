@@ -1,3 +1,7 @@
+## 24th October 2019
+* Retrieve Self Assessment Tax Calculation Taxable Income - 'savings' array renamed to 'ukSavings'
+
+
 ## 10th October 2019
 🎉**Endpoints released for testing** `v1.0` `Testable in Sandbox`
 * Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs
