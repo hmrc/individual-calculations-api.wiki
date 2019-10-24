@@ -1,5 +1,6 @@
 ## 24th October 2019
-:wrench: Retrieve Self Assessment Tax Calculation Taxable Income - 'savings' array renamed to 'ukSavings'
+:wrench: Updates to: `v1.0` `Testable in Sandbox`
+* Retrieve Self Assessment Tax Calculation Taxable Income - 'savings' array renamed to 'ukSavings'
 
 
 ## 10th October 2019
