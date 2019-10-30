@@ -1,3 +1,7 @@
+## 30th October 2019
+**📦Updates to all endpoints** `v1.0` `Documentation and Testable in Sandbox`
+ * Implemented HATEOAS links on responses from all endpoints
+
 ## 24th October 2019
 :wrench: Updates to: `v1.0` `Testable in Sandbox`
 * Retrieve Self Assessment Tax Calculation Taxable Income - 'savings' array renamed to 'ukSavings'
