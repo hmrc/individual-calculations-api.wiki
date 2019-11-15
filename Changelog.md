@@ -1,3 +1,11 @@
+## 15th November 2019
+**📦Updates to endpoints:** `v1.0` `Documentation and Testable in Sandbox`
+* Retrieve SA Tax Calculation Taxable Income - Business profit and loss field order changed (SE, UK Property FHL/Non-FHL)
+* Retrieve SA Tax Calculation Taxable Income - Field descriptions adjusted for clarity
+* Retrieve SA Tax Calculation Income Tax & Nics - New totalClass4LossesCarriedForward field added
+* Retrieve SA Tax Calculation Income Tax & Nics - Class 4 NICs changed field order (readability clarity)
+* Retrieve SA Tax Calculation Income Tax & Nics Calculated - Field descriptions adjusted for clarity
+
 ## 30th October 2019
 **📦Updates to all endpoints** `v1.0` `Documentation and Testable in Sandbox`
  * Implemented HATEOAS links on responses from all endpoints
