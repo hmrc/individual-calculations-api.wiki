@@ -1,3 +1,10 @@
+## 10th October 2019
+**:wrench: Modified RULE_TAX_YEAR error** `v1.0` `Testable in Sandbox`
+ * Error RULE_TAX_YEAR_EXCEEDED updated to RULE_TAX_YEAR_INVALID to better explain the scenario
+ * Affected endpoints:
+   * List Calculations
+   * Trigger Calculation
+
 ## 15th November 2019
 **📦Updates to endpoints:** `v1.0` `Documentation and Testable in Sandbox`
 * Retrieve SA Tax Calculation Taxable Income - Business profit and loss field order changed (SE, UK Property FHL/Non-FHL)
