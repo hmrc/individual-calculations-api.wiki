@@ -1,3 +1,6 @@
+## 16th December 2019
+**🎉 Released v1.0 to Production** `v1.0` `Deployed to Production`
+
 ## 10th October 2019
 **:wrench: Modified RULE_TAX_YEAR error** `v1.0` `Testable in Sandbox`
  * Error RULE_TAX_YEAR_EXCEEDED updated to RULE_TAX_YEAR_INVALID to better explain the scenario
