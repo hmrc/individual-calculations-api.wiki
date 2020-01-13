@@ -1,3 +1,7 @@
+## 13th January 2020
+:book: **Documentation improvements** `v1.0` `Documentation only`
+* Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs
+
 ## 16th December 2019
 **🎉 Released v1.0 to Production** `v1.0` `Deployed to Production`
 
