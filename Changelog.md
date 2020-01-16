@@ -1,3 +1,8 @@
+## 16th January 2020
+:book: **Documentation improvements** `v1.0` `Documentation only`
+* Retrieve Self Assessment Tax Calculation Taxable Income<br>
+Field ...ukPropertyNonFhl.lossClaimsDetail.claimsNotApplied[].**claimType** updated to have correct enum values
+
 ## 13th January 2020
 :book: **Documentation improvements** `v1.0` `Documentation only`
 * Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs
