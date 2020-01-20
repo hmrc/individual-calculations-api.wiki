@@ -1,3 +1,7 @@
+## 20th January 2020
+:book: **Documentation improvements** & :wrench: **Modified Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs endpoint** `v1.0` `Testable in Sandbox`
+* Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs fields `summary.totalReliefs`, `detail.reliefs.residentialFinanceCosts.allowableAmount`, `detail.reliefs.residentialFinanceCosts.amountClaimed` and `detail.reliefs.residentialFinanceCosts.propertyFinanceRelief` now allow decimal places in response body
+
 ## 16th January 2020
 :book: **Documentation improvements** `v1.0` `Documentation only`
 * Retrieve Self Assessment Tax Calculation Taxable Income<br>
