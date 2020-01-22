@@ -1,6 +1,15 @@
+## 22nd January 2020
+:wrench: **Modified Retrieve Self Assessment Tax Calculation Taxable Income endpoint** `v1.0` `Deployed to Production`<br>
+**New Fields:**<br>
+..selfEmployments[].lossesSummary.`carrySidewaysIncomeTaxLossesUsed`<br>
+..ukPropertyNonFhl.lossesSummary.`carrySidewaysIncomeTaxLossesUsed`<br>
+**Removed Field:**<br>
+..selfEmployments[].lossClaimsDetail.unclaimedLosses.`expires`
+
 ## 20th January 2020
-:book: **Documentation improvements** & :wrench: **Modified Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs endpoint** `v1.0` `Testable in Sandbox`
-* Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs fields `summary.totalReliefs`, `detail.reliefs.residentialFinanceCosts.allowableAmount`, `detail.reliefs.residentialFinanceCosts.amountClaimed` and `detail.reliefs.residentialFinanceCosts.propertyFinanceRelief` now allow decimal places in response body
+:wrench: **Modified Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs endpoint** `v1.0` `Deployed to Production`
+* Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs fields
+`summary.totalReliefs`, `detail.reliefs.residentialFinanceCosts.allowableAmount`, `detail.reliefs.residentialFinanceCosts.amountClaimed` and `detail.reliefs.residentialFinanceCosts.propertyFinanceRelief` now allow decimal places in response body
 
 ## 16th January 2020
 :book: **Documentation improvements** `v1.0` `Documentation only`
