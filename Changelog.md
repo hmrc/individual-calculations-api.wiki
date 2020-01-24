@@ -1,3 +1,10 @@
+## 24th January 2020
+:wrench: **Modified Retrieve Self Assessment Tax Calculation Taxable Income endpoint** `v1.0` `Deployed to Production`<br>
+New optional 'Business Source Adjustable Summary' object within each business source:<br>
+..businessProfitAndLoss.selfEmployments[].`bsas`<br>
+..payPensionsProfit.businessProfitAndLoss.ukPropertyFhl.`bsas`<br>
+..payPensionsProfit.businessProfitAndLoss.ukPropertyNonFhl.`bsas`<br>
+
 ## 22nd January 2020
 :wrench: **Modified Retrieve Self Assessment Tax Calculation Taxable Income endpoint** `v1.0` `Deployed to Production`<br>
 **New Fields:**<br>
