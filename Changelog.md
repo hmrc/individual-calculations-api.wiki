@@ -1,3 +1,13 @@
+## 5th May 2020
+:wrench: **Modified Retrieve self assessment tax calculation income tax NICs calculated endpoint** `v1.0` `Deployed to Production`<br>
+New optional field :<br>
+..detail.taxDeductedAtSource.`cis`<br>
+
+## 5th May 2020
+:wrench: **Modified Retrieve self assessment tax calculation taxable income endpoint** `v1.0` `Deployed to Production`<br>
+New optional field :<br>
+..payPensionsProfit.businessProfitAndLoss.ukPropertyNonFhl.lossClaimsSummary.`broughtForwardCarrySidewaysIncomeTaxLossesUsed`<br>
+
 ## 24th January 2020
 :wrench: **Modified Retrieve Self Assessment Tax Calculation Taxable Income endpoint** `v1.0` `Deployed to Production`<br>
 New optional 'Business Source Adjustable Summary' object within each business source:<br>
