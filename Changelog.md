@@ -1,11 +1,77 @@
-## 22nd September 2020
-:wrench: **Modified Retrieve self assessment tax calculation end of year estimate endpoint** `v1.0` `Testable in Sandbox`<br>
-New optional fields:<br>
-summary.`totalStudentLoansRepaymentAmount`<br>
+## 7th October 2020
+:wrench: **Modified Retrieve self assessment tax calculation taxable income endpoint** `v1.0` `Testable in Sandbox`<br>
+New optional fields and objects:<br>
+
+> detail.payPensionsProfit.`totalForeignPropertyProfit`<br>
+detail.payPensionsProfit.`totalEeaFhlProfit`<br>
+detail.payPensionsProfit.`totalEmploymentIncome`<br>
+
+> detail.`totalOccupationalPensionIncome`<br>
+detail.`totalStateBenefitsIncome`<br>
+detail.`totalBenefitsInKind`<br>
+detail.`totalPayeEmploymentAndLumpSumIncome`<br>
+detail.`totalEmploymentExpenses`<br>
+
+> detail.payPensionsProfit.businessProfitAndLoss.`eeaPropertyFhl` _object_<br>
+detail.payPensionsProfit.businessProfitAndLoss.eeaPropertyFhl.`bsas` _object_<br>
+detail.payPensionsProfit.businessProfitAndLoss.eeaPropertyFhl.`lossClaimsSummary` _object_<br>
+detail.payPensionsProfit.businessProfitAndLoss.eeaPropertyFhl.`lossClaimsDetail` _object_<br>
+
+> detail.payPensionsProfit.businessProfitAndLoss.`foreignProperty` _object_<br>
+detail.payPensionsProfit.businessProfitAndLoss.foreignProperty.`bsas` _object_<br>
+detail.payPensionsProfit.businessProfitAndLoss.foreignProperty.`lossClaimsSummary` _object_<br>
+detail.payPensionsProfit.businessProfitAndLoss.foreignProperty.`lossClaimsDetail` _object_<br>
+
+> detail.`savingsAndGains.ukSecurities` _object_<br>
+detail.`lumpSums` _object_<br>
+detail.`gainsOnLifePolicies` _object_<br>
+
+:wrench: **Modified Retrieve self assessment tax calculation income tax NICs calculated endpoint** `v1.0` `Testable in Sandbox`<br>
+New optional fields and objects:<br>
+
+> summary.incomeTax.`totalPensionSavingsTaxCharges`<br>
+summary.incomeTax.`statePensionLumpSumCharges`<br>
+summary.incomeTax.`incomeTaxDueAfterTaxReductions`<br>
+summary.incomeTax.`totalIncomeTaxDue`<br>
+
+> summary.`totalStudentLoansRepaymentAmount`<br>
+summary.`totalAnnualPaymentsTaxCharged`<br>
+summary.`totalRoyaltyPaymentsTaxCharged`<br>
 summary.`totalAnnualPaymentsTaxCharged`<br>
 summary.`totalRoyaltyPaymentsTaxCharged`<br>
 summary.`totalTaxDeducted`<br>
-detail.otherDividends.`taxableIncome`<br>
+
+> detail.incomeTax.`lumpSums` _object_<br>
+detail.incomeTax.`gainsOnLifePolicies` _object_<br>
+detail.`studentLoans` _object_<br>
+
+> detail.pensionSavingsTaxCharges.`totalPensionCharges`<br>
+detail.pensionSavingsTaxCharges.`totalTaxPaid`<br>
+detail.pensionSavingsTaxCharges.`totalPensionChargesDue`<br>
+
+> detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`lumpSumBenefitTakenInExcessOfLifetimeAllowance` _object_<br>
+detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`benefitInExcessOfLifetimeAllowance` _object_<br>
+detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionSchemeUnauthorisedPaymentsSurcharge` _object_<br>
+detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionSchemeUnauthorisedPaymentsNonSurcharge` _object_<br>
+detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionSchemeOverseasTransfers` _object_<br>
+detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionContributionsInExcessOfTheAnnualAllowance` _object_<br>
+detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`overseasPensionContributions` _object_<br>
+
+> detail.taxDeductedAtSource.`securities`<br>
+detail.taxDeductedAtSource.`voidedIsa`<br>
+detail.taxDeductedAtSource.`payeEmployments`<br>
+detail.taxDeductedAtSource.`occupationalPensions`<br>
+detail.taxDeductedAtSource.`stateBenefits`<br>
+
+## 22nd September 2020
+:wrench: **Modified Retrieve self assessment tax calculation end of year estimate endpoint** `v1.0` `Testable in Sandbox`<br>
+New optional fields:<br>
+> summary.`totalStudentLoansRepaymentAmount`<br>
+summary.`totalAnnualPaymentsTaxCharged`<br>
+summary.`totalRoyaltyPaymentsTaxCharged`<br>
+summary.`totalTaxDeducted`<br>
+
+> detail.otherDividends.`taxableIncome`<br>
 detail.stateBenefits.`taxableIncome`<br>
 detail.ukSecurities.`taxableIncome`<br>
 detail.foreignProperty.`taxableIncome`<br>
@@ -13,33 +79,16 @@ detail.foreignProperty.`finalised`<br>
 detail.foreignInterest.`taxableIncome`
 
 :wrench: **Modified Retrieve self assessment tax calculation allowances, deductions and reliefs endpoint** `v1.0` `Testable in Sandbox`<br>
-New optional fields:<br>
-detail.allowancesAndDeductions.`qualifyingLoanInterestFromInvestments`<br>
+New optional fields and objects:<br>
+> detail.allowancesAndDeductions.`qualifyingLoanInterestFromInvestments`<br>
 detail.allowancesAndDeductions.`postCessationTradeReceipts`<br>
 detail.allowancesAndDeductions.`paymentsToTradeUnionsForDeathBenefits`<br>
-detail.allowancesAndDeductions.annualPayments.`grossAnnualPayments`<br>
-detail.allowancesAndDeductions.annualPayments.`reliefClaimed`<br>
-detail.allowancesAndDeductions.annualPayments.`rate`<br>
-detail.allowancesAndDeductions.pensionContributions.`totalPensionContributions`<br>
-detail.allowancesAndDeductions.pensionContributions.`retirementAnnuityPayments`<br>
-detail.allowancesAndDeductions.pensionContributions.`paymentToEmployersSchemeNoTaxRelief`<br>
-detail.allowancesAndDeductions.pensionContributions.`overseasPensionSchemeContributions`<br>
-detail.reliefs.foreignTaxCreditRelief[].`incomeSourceType`<br>
-detail.reliefs.foreignTaxCreditRelief[].`incomeSourceId`<br>
-detail.reliefs.foreignTaxCreditRelief[].`countryCode`<br>
-detail.reliefs.foreignTaxCreditRelief[].`allowableAmount`<br>
-detail.reliefs.foreignTaxCreditRelief[].`rate`<br>
-detail.reliefs.foreignTaxCreditRelief[].`amountUsed`<br>
-detail.reliefs.pensionContributionReliefs.`totalPensionContributionReliefs`<br>
-detail.reliefs.pensionContributionReliefs.`regularPensionContributions`<br>
-detail.reliefs.pensionContributionReliefs.`oneOffPensionContributionsPaid`<br>
-detail.reliefs.reliefsClaimed[].`type`<br>
-detail.reliefs.reliefsClaimed[].`amountClaimed`<br>
-detail.reliefs.reliefsClaimed[].`allowableAmount`<br>
-detail.reliefs.reliefsClaimed[].`amountUsed`<br>
-detail.reliefs.reliefsClaimed[].`rate`<br>
+detail.allowancesAndDeductions.`annualPayments` _object_<br>
+detail.allowancesAndDeductions.`pensionContributions` _object_<br>
 
-
+> detail.reliefs.`foreignTaxCreditRelief` _object_<br>
+detail.reliefs.`reliefsClaimed` _object_<br>
+detail.reliefs.`pensionContributionReliefs` _object_<br>
 
 ## 5th May 2020
 :wrench: **Modified Retrieve self assessment tax calculation income tax NICs calculated endpoint** `v1.0` `Deployed to Production`<br>
