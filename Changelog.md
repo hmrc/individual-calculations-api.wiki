@@ -48,14 +48,7 @@ detail.`studentLoans` _object_<br>
 > detail.pensionSavingsTaxCharges.`totalPensionCharges`<br>
 detail.pensionSavingsTaxCharges.`totalTaxPaid`<br>
 detail.pensionSavingsTaxCharges.`totalPensionChargesDue`<br>
-
-> detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`lumpSumBenefitTakenInExcessOfLifetimeAllowance` _object_<br>
-detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`benefitInExcessOfLifetimeAllowance` _object_<br>
-detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionSchemeUnauthorisedPaymentsSurcharge` _object_<br>
-detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionSchemeUnauthorisedPaymentsNonSurcharge` _object_<br>
-detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionSchemeOverseasTransfers` _object_<br>
-detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`pensionContributionsInExcessOfTheAnnualAllowance` _object_<br>
-detail.pensionSavingsTaxCharges.pensionSavingsTaxChargesDetail.`overseasPensionContributions` _object_<br>
+> detail.pensionSavingsTaxCharges.`pensionSavingsTaxChargesDetail` _contains multiple objects_<br>
 
 > detail.taxDeductedAtSource.`securities`<br>
 detail.taxDeductedAtSource.`voidedIsa`<br>
