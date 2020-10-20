@@ -37,8 +37,6 @@ summary.incomeTax.`totalIncomeTaxDue`<br>
 > summary.`totalStudentLoansRepaymentAmount`<br>
 summary.`totalAnnualPaymentsTaxCharged`<br>
 summary.`totalRoyaltyPaymentsTaxCharged`<br>
-summary.`totalAnnualPaymentsTaxCharged`<br>
-summary.`totalRoyaltyPaymentsTaxCharged`<br>
 summary.`totalTaxDeducted`<br>
 
 > detail.incomeTax.`lumpSums` _object_<br>
