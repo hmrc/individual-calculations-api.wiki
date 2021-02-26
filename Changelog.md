@@ -90,7 +90,7 @@ The following objects are new:
 - Retrieve SA Tax Calculation Income Tax and NICs Calculated - *Internal updates only*<br>
 - Retrieve SA Tax Calculation Allowances, Deductions and Reliefs - *Removed fields (note: they will be available in `v2.0`)*<br>
 ```
-The following items will no longer be returned after the next Production release:
+The following items will no longer be returned after the next Production release in April 2021:
     "reliefs": {
        "residentialFinanceCosts": {...}, (removed)
        "foreignTaxCreditRelief": [...], (removed)
