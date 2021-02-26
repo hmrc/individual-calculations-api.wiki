@@ -9,7 +9,7 @@
 - Intent to Crystallise<br>
 - Crystallisation<br>
 
-*The following endpoints have new optional fields:*
+*The following endpoints have new objects and fields:*
 - Retrieve SA Tax Calculation Taxable Income<br>
 ```
 The following fields are new:
