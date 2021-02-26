@@ -1,3 +1,107 @@
+## 26th February 2021
+🎉 **New API Version - `v2.0` endpoints available in Sandbox** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)<br>
+
+*The following endpoints contain no changes:*
+- List SA Tax Calculations<br>
+- Trigger a SA Tax Calculation<br>
+- Retrieve SA Tax Calculation Metadata<br>
+- Retrieve SA Tax Calculation Messages<br>
+- Intent to Crystallise<br>
+- Crystallisation<br>
+
+*The following endpoints have new optional fields:*
+- Retrieve SA Tax Calculation Taxable Income<br>
+```
+The following fields are new:
+  "detail": {
+    "payPensionsProfit": {
+      "totalSeafarersDeduction":
+      "totalForeignTaxOnForeignEmployment":
+      "totalShareSchemesIncome":
+      "totalOverseasPensionsStateBenefitsRoyalties":
+      "totalAllOtherIncomeReceivedWhilstAbroad":
+      "totalOverseasIncomeAndGains":
+      "totalForeignBenefitsAndGifts":
+    },
+    "savingsAndGains": {
+      "totalOfAllGains":
+      "totalUkSavingsAndSecurities":
+      "totalGainsWithNoTaxPaidAndVoidedIsa":
+      "totalForeignGainsOnLifePoliciesNoTaxPaid":
+      "totalForeignSavingsAndGainsIncome":
+    },
+    "dividends": {
+      "totalUkDividends":
+      "totalForeignDividends":
+    },
+    "gainsOnLifePolicies": {
+      "totalUkGainsWithTaxPaid":
+      "totalForeignGainsOnLifePoliciesWithTaxPaid":
+    }
+  }
+```
+- Retrieve SA Tax Calculation Income Tax and NICs Calculated<br>
+```
+The following fields and objects are new:
+  "detail": {
+    "incomeTax": {
+      "giftAid": {
+        "giftAidTaxReductions":
+        "incomeTaxChargedAfterGiftAidTaxReductions":
+        "giftAidCharge":
+      }
+    },
+    "pensionSavingsTaxCharges": {
+      "pensionSavingsTaxChargesDetail": {
+        "excessOfLifetimeAllowance": {...}
+        "pensionSchemeUnauthorisedPayments": {...}
+      }
+    },
+    "nics": {
+        "class2VoluntaryContributions":
+      },
+    "taxDeductedAtSource": {
+      "specialWithholdingTaxOrUkTaxPaid":
+    }
+  }
+```
+- Retrieve SA Tax Calculation Allowances, Deductions and Reliefs<br>
+```
+The following objects are new and contain different fields and structure than found previously in v1.0:
+    "reliefs": {
+      "residentialFinanceCosts": {...}
+      "foreignTaxCreditRelief": {...}
+    }
+```
+- Retrieve SA Tax Calculation End Of Year Estimate<br>
+```
+The following objects are new:
+  "detail": {
+    "foreignCompanyDividends": {...},
+    "eeaPropertyFhl": {...},
+    "otherIncome": {...},
+    "foreignPension": {...}
+  }
+```
+
+## 24th February 2021
+:wrench: **Updates to `v1.0` endpoints - released to Sandbox** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0)
+- Retrieve SA Tax Calculation Taxable Income - *Internal updates only*<br>
+- Retrieve SA Tax Calculation Income Tax and NICs Calculated - *Internal updates only*<br>
+- Retrieve SA Tax Calculation Allowances, Deductions and Reliefs - *Removed fields (note: they will be available in `v2.0`)*<br>
+```
+The following items will no longer be returned after the next Production release:
+    "reliefs": {
+       "residentialFinanceCosts": {...}, (removed)
+       "foreignTaxCreditRelief": [...], (removed)
+    }
+```
+
+🎉 **New `v1.0` endpoints - available in Sandbox** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0)
+- Intent to Crystallise<br>
+- Crystallisation
+
+
 ## 7th October 2020
 :wrench: **Modified Retrieve self assessment tax calculation taxable income endpoint** `v1.0` `Testable in Sandbox`<br>
 New optional fields and objects:<br>
