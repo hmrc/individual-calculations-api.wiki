@@ -1,3 +1,14 @@
+## 12th March 2021
+:wrench: **Update to `v1.0` and `v2.0` endpoint - released to Sandbox** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0) | [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+- Retrieve SA Tax Calculation Income Tax and NICs Calculated
+```
+The following fields now return decimals - due for production release in April
+    "taxDeductedAtSource": {
+      "savings": 12500.99,
+      "ukLandAndProperty": 12500.99
+    }
+```
+
 ## 26th February 2021
 🎉 **New API Version - `v2.0` endpoints available in Sandbox** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)<br>
 
