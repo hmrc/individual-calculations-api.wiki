@@ -1,3 +1,7 @@
+## 19th April 2021
+🎉 **`v1.0` endpoints released into Production** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0)<br>
+🎉 **`v2.0` endpoints released into Production** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)<br>
+
 ## 12th March 2021
 :wrench: **Update to `v1.0` and `v2.0` endpoint - released to Sandbox** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0) | [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 - Retrieve SA Tax Calculation Income Tax and NICs Calculated
