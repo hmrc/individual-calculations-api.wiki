@@ -1,3 +1,16 @@
+## 12th May 2021
+Removal of redundant fields from **Retrieve SA Tax Calculation Taxable Income** - `v1.0` and `v2.0` - **Released into Production**<br>
+UK Securities do not return an ID or name, so have been removed.
+```
+      "ukSecurities": [
+        {
+          "ukSecuritiesAccountId": "000000000000001",
+          "ukSecuritiesAccountName": "account name"
+        }
+      ]
+```
+
+
 ## 19th April 2021
 🎉 **`v1.0` endpoints released into Production** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/1.0)<br>
 🎉 **`v2.0` endpoints released into Production** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)<br>
