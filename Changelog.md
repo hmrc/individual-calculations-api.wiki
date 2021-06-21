@@ -1,3 +1,7 @@
+## 21st June 2021
+**:wrench: Adjusted Documentation for Endpoints**
+  * Added new text to the **businessId** field description to account for the change from **selfEmploymentId** to **businessId**
+
 ## 12th May 2021
 Removal of redundant fields from **Retrieve SA Tax Calculation Taxable Income** - `v1.0` and `v2.0` - **Released into Production**<br>
 UK Securities do not return an ID or name, so have been removed.
